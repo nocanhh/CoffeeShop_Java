@@ -1,1 +1,22 @@
-/build/
+# IntelliJ
+.idea/
+
+# Eclipse
+.settings/
+.project
+.classpath
+
+# AI tools
+.agent/
+.gemini/
+
+# Build files
+build/
+out/
+target/
+
+# Java
+*.class
+
+# Logs
+*.log
